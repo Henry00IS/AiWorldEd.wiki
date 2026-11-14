@@ -8,3 +8,4 @@ Switch between one, two, three or four views.
 
 - Change a view's type with its name dropdown (e.g. **PERSPECTIVE ▾**).
 - **Maximize** a view with the ⛶ button in its header.
+- **Detached Viewport** (top toolbar) opens a view in its own window.

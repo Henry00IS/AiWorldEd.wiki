@@ -12,6 +12,8 @@ Save, load, import and export your level.
 | Load | `Ctrl+O` |
 | Export (FBX, glTF, GLB, OBJ) | `Ctrl+Shift+E` |
 
+**Recent** reopens a recent level. **Level History…** restores an earlier saved version.
+
 **Import** brings in Valve maps (`.vmf`), OBJ, glTF and FBX.
 
 ![Import submenu](images/menu-file-import.png)

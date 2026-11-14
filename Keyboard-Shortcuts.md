@@ -10,6 +10,7 @@ All defaults. Change them in [Settings](Settings) → **Keyboard**.
 | `1` `2` `3` | Vertex, Edge, Face (Edit Mode) |
 | `Shift+E` | Extrude faces |
 | `Escape` | Cancel / deselect |
+| `Space` | [Play Mode](Play-Mode) |
 
 | Edit | |
 |---|---|

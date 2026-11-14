@@ -17,6 +17,7 @@
 - [Duplicate](Duplicate)
 - [Snapping](Snapping)
 - [Align](Align)
+- [Object Menu](Object-Menu)
 - [Grid Tool](Grid-Tool)
 
 **Modeling**
@@ -39,7 +40,8 @@
 - [Texture Browser](Texture-Browser)
 - [UV Editor](UV-Editor)
 
-**Project & Files**
+**Play & Files**
+- [Play Mode](Play-Mode)
 - [Project Folder](Project-Folder)
 - [Files & Export](Files-and-Export)
 - [Collaborate](Collaborate)
