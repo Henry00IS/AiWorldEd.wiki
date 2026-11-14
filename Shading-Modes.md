@@ -1,15 +1,24 @@
 # Shading Modes
 
-Change how the viewport draws your level.
+Change how a viewport draws your level.
 
 ![Cycling shading modes](images/shading-modes.gif)
 
-**Where:** buttons in each viewport header.
+**Where:** buttons in each viewport header. **Shortcuts:** `1`–`6` in Object Mode.
 
-| Mode | Use it to |
+| Mode | Key | Use it to |
+|---|---|---|
+| **Solid** | `1` | See textured, lit surfaces |
+| **Wireframe** | `2` | See every edge |
+| **Flat** | `3` | See textures without lighting |
+| **Wireframe Overlay** | `4` | Textured surfaces with every edge drawn on top |
+| **Clay** | `5` | Judge shapes: plain grey, lit, with brush wires |
+| **Overlap** | `6` | See brush volumes: cyan adds, orange subtracts, violet intersects. Overlaps glow brighter |
+
+The three toggles on the left of the header add overlays:
+
+| Toggle | Shows |
 |---|---|
-| **Solid** | See textured, lit surfaces |
-| **Wireframe** | See every edge |
-| **Flat** | See shapes without lighting |
-| **Clay** | Judge form without textures |
-| **Overlap** | See brush volumes: additive cyan, subtractive orange, intersecting violet |
+| **Content and brush wireframes** | Outlines of meshes and brushes |
+| **Final mesh wireframe** | Triangle edges of the built level |
+| **Projected surface grid** | The grid painted onto surfaces |

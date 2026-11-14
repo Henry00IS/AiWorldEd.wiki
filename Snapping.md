@@ -11,8 +11,12 @@ Keep moves and sizes on clean grid steps.
 | Snap on / off | Click **#** |
 | Smaller / larger step | `,` / `.` (or **−** / **+**) |
 | Jump three steps | `Shift+,` / `Shift+.` |
-| Snap to vertices, edges or faces | **Vertex**, **Edge**, **Face** buttons |
+| Snap to corners, edges or faces of other objects | **Vertex**, **Edge**, **Face** buttons |
 
-The current step shows in the status bar, e.g. `Snap: On (0.25)`.
+Steps go from 1/32 m up to 64 m. The current step shows in the status bar, e.g. `Snap: On (0.25)`.
 
-**Global / Local** sets gizmo axes to the world or the object.
+| Button | What it does |
+|---|---|
+| **Global / Local** | Gizmo arrows follow the world or the object |
+| **Pos Lock** | On: textures stick to objects when you move or rotate them. Off: they stay in place in the world |
+| **Stretch Lock** | On: textures stretch when you scale. Off: they keep their tile size |

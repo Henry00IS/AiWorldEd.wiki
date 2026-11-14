@@ -4,9 +4,15 @@ Pick whole objects.
 
 ![Selecting an object](images/select-click.gif)
 
-**Where:** viewport tools, top arrow button. **Shortcut:** `O` or `Tab`.
+**Where:** viewport tools, top arrow button. **Shortcut:** `O`. `Tab` switches between Object Mode and [Edit Mode](Edit-Mode).
 
-- **Click** an object to select it. Click empty space to deselect.
-- `Shift+Click` adds, `Ctrl+Click` toggles.
-- **Drag** a box to select several.
-- `Escape` clears the selection.
+| Action | Input |
+|---|---|
+| Select | **Click** an object. Click empty space to deselect |
+| Add to selection | `Shift+Click` |
+| Toggle one object | `Ctrl+Click` |
+| Select several | **Drag** a box |
+| Clear selection | `Escape` |
+| Grab / rotate / scale freely | `G` / `R` / `S` |
+
+The tool bar next to it holds **Object Mode ▾**, the four transform modes (**Bounds** `T`, **Move** `W`, **Rotate** `E`, **Scale** `R`), the [Object](Object-Menu) menu and the [Align](Align) menu.

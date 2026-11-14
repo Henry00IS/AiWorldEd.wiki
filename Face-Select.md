@@ -6,5 +6,12 @@ Select single faces to texture or extrude them.
 
 **Where:** viewport tools, second button. **Shortcut:** `Shift+Tab` (`Tab` to go back)
 
-- **Click** a face to select it. `Shift`/`Ctrl` to add more.
-- With faces selected: [Texture Browser](Texture-Browser), [UV Editor](UV-Editor) or [Extrude](Extrude).
+| Action | Input |
+|---|---|
+| Select a face | **Click** |
+| Add faces | `Shift+Click`, or drag across faces |
+| Remove faces | `Ctrl+Click` or `Ctrl`+drag |
+| Move / rotate / scale the texture | `G` / `R` / `S` |
+| Smear the texture while dragging | Hold `M` |
+
+With faces selected, use the tool bar: **UV Editor** ([UV Editor](UV-Editor)) or **Extrude** ([Extrude](Extrude)). Click a texture in the [Texture Browser](Texture-Browser) to paint them.

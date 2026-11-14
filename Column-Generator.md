@@ -1,9 +1,25 @@
 # Column Generator
 
-Adds a ready-made column brush.
+Fills a box with a turned column, post or pillar.
 
 ![Adding a column](images/column-generator.gif)
 
-**Where:** select a brush → Properties → **Solid Model → +Column**.
+**Where:** select the solid model (or a brush) → Properties → **Solid Model → +Column**.
 
-Pick a section shape (round, square, polygon…) or a profile preset in Properties.
+1. Click **+Column**. A column volume appears.
+2. Resize the box with the [Bounds Tool](Bounds-Tool). The column refits to it.
+3. Click **Profile** to open the curve editor. Pick from **Presets…** (Doric, Tuscan, Solomonic, bedposts, bottles and 100+ more) or drag the points to draw your own.
+
+| Option | What it does |
+|---|---|
+| **Profile** | The outline from bottom (left) to top (right). Click it to edit the curve |
+| **Sides** | Number of sides on round sections (4 to 32) |
+| **Depth / width** | Squashes the column front to back. Round becomes oval |
+| **Fixed Base / Top Height** | Keeps the base or capital the same height when you resize |
+| **Wrap** | **Stretch** the texture once around, or **Tile** it |
+| **Repeat Around / Along** | How often the texture repeats |
+| **Cap Textures** | Own textures for flat top and bottom faces |
+| **Smooth Shading** | Curved faces below this angle look smooth |
+| **Operation** | **Add**, **Subtract** or **Intersect** (also `A`) |
+
+**In the profile editor:** each segment can be **Round**, **Square**, **Polygon**, **Cross**, **Bar** or **Stadium**, with its own **Rotation °** and **Twist °** (twisted columns). Use **Mirror**, **Flip**, **Straighten**, **Flatten**, **Snap** and **Save / Load** (`.aicurve`) from its toolbar.

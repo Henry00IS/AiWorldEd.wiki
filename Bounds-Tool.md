@@ -8,6 +8,9 @@ Resize an object by dragging its sides. The opposite side stays put.
 
 1. Select an object.
 2. Press `T`.
-3. Drag a handle. Numbers show the size.
+3. Drag a handle on a side. Numbers show the size as you drag.
+
+- The box follows the object's own rotation, so it works on turned objects too.
+- Works on brushes, meshes and generator volumes ([Stairs](Stairs-Generator), [Arch](Arch-Generator), [Column](Column-Generator)).
 
 > **Tip:** Turn on [Snapping](Snapping) for clean, grid-aligned sizes.

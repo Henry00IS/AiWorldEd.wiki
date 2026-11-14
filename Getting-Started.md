@@ -16,4 +16,11 @@ AiWorldEd runs in your browser. **[Open the editor](https://Henry00IS.github.io/
 
 ![Viewport tools](images/viewport-tools.png)
 
+### Your first room in one minute
+
+1. Select the brush and press `A` to make it **Subtractive**, or tick **Inverted World** in [Solid Model](Solid-Model).
+2. Press `T` and drag its sides to size the room ([Bounds Tool](Bounds-Tool)).
+3. Click **+Stairs** or **+Arch** to add a [staircase](Stairs-Generator) or [doorway](Arch-Generator).
+4. Hover the Perspective view and press `Space` to walk through it ([Play Mode](Play-Mode)).
+
 **Next:** [Navigation](Navigation) · [Object Select](Object-Select) · [Move Tool](Move-Tool)

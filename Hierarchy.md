@@ -6,8 +6,14 @@ Lists every object in the scene. Click to select, hide, lock or reorganize.
 
 **Where:** right side of the editor, next to Properties.
 
-- **Click** a name to select it. `Shift`/`Ctrl` adds to the selection.
-- **Double-click** a name to rename it.
-- **Drag** an item onto another to parent it.
-- 👁 **hides**, 🔒 **locks** (no edits, moves or deletes).
-- **Right-click** for more actions. Type in **Search…** to filter.
+| Action | Input |
+|---|---|
+| Select | **Click** a name. `Shift` / `Ctrl` adds to the selection |
+| Rename | **Double-click** a name |
+| Parent or reorder | **Drag** onto or between items |
+| Hide / show | 👁 |
+| Lock (no edits, moves or deletes) | 🔒 |
+| Filter | Type in **Search…** |
+| More | **Right-click**: **Duplicate**, **Group**, **Ungroup**, **Toggle Visibility**, **Delete** |
+
+`Shift+G` groups the selection, `Shift+U` ungroups it.

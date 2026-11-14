@@ -6,16 +6,30 @@ Save, load, import and export your level.
 
 **Where:** **File** menu.
 
-| Action | Shortcut |
-|---|---|
-| Save | `Ctrl+S` |
-| Load | `Ctrl+O` |
-| Export (FBX, glTF, GLB, OBJ) | `Ctrl+Shift+E` |
-
-**Recent** reopens a recent level. **Level History…** restores an earlier saved version.
-
-**Import** brings in Valve maps (`.vmf`), OBJ, glTF and FBX.
+| Command | Shortcut | What it does |
+|---|---|---|
+| **New** | | Start an empty scene (asks first) |
+| **Save / Save As…** | `Ctrl+S` | Save the level as a scene file |
+| **Load…** | `Ctrl+O` | Open a saved level |
+| **Recent** | | Reopen a recent level |
+| **Level History…** | | Restore an earlier save |
+| **Import** | | Bring in Valve maps (`.vmf`), OBJ, glTF / GLB and FBX |
+| **Export…** | `Ctrl+Shift+E` | Write the level as FBX, glTF, GLB or OBJ |
 
 ![Import submenu](images/menu-file-import.png)
 
-> **Tip:** In the Export dialog, pick your **Target Program** (Godot, Unity, Blender or Unreal Engine) so axes and units match.
+### Export options
+
+| Option | What it does |
+|---|---|
+| **Target Program** | **Godot**, **Unity**, **Blender** or **Unreal Engine**. Sets axes and units so the level arrives the right way up and size |
+| **Format** | FBX, glTF, GLB or OBJ |
+| **Encoding** (FBX) | **Binary** (recommended, smaller) or **ASCII** |
+| **Textures** | **Embedded** in the file, or **Copy Into Directory** next to it. GLB always embeds |
+| **Include Materials (.mtl)** (OBJ) | Writes the materials file so textures come along |
+| **Textures Folder** | Sub-folder for copied textures. Blank = next to the model |
+| **File Name / Folder** | Where it is saved |
+
+### Level History
+
+Your level is saved as you work. **Autosaves** protect you from a crash; snapshots are kept for 14 days. Click **Restore** to go back. **Star** a save to keep it forever.

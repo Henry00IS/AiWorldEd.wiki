@@ -1,23 +1,46 @@
 # Modifier Volumes
 
-Boxes that change everything inside them: bevel, array, mirror, shear and more.
+Boxes that change the brushes inside them: bevel, repeat, mirror, lean or smooth. Your brushes stay as they are; **Bake to Brushes** makes the result permanent.
 
 **Where:** **Add → Brushes**.
 
 ![Add Brushes menu](images/menu-add-brushes.png)
 
-| Volume | What it does |
-|---|---|
-| **Bevel** | Rounds edges |
-| **Array / Radial Array / Transform Array** | Repeats content |
-| **Mirror** | Mirrors content |
-| **Shear** | Slants content |
-| **Smooth Shading** | Smooths surfaces |
-
-1. Add a volume.
-2. Place it over your geometry.
-3. Adjust it in Properties.
+1. Add a volume and place it over your brushes.
+2. Select the volume. Its **stack** shows in Properties.
+3. Click **+ Add Modifier** to stack more, e.g. Stairs, then Bevel, then Mirror. They run top to bottom.
 
 ![Bevel volume](images/bevel-volume.png)
 
+| Volume | What it does |
+|---|---|
+| **Bevel** | Chamfers or rounds outer edges |
+| **Array** | Repeats content in a line |
+| **Radial Array** | Repeats content around an axis: colonnades, spiral stairs |
+| **Transform Array** | Repeats the same move and turn: spirals, fans |
+| **Mirror** | Adds a mirrored copy |
+| **Shear** | Leans content along one axis |
+| **Smooth Shading** | Smooths curved surfaces without changing shape |
+| **Modifier Volume** | Empty stack: build your own |
+
 ![Array volume](images/array-volume.png)
+
+### Stack controls
+
+| Control | What it does |
+|---|---|
+| **Capture** | **Whole Groups** copies a group with all its brushes; **Single Brushes** works brush by brush |
+| **⋯ menu** | **Bake to Brushes** (make it real geometry), **Copy / Paste Modifiers**, **Fold / Unfold All** |
+| **Card menu** | Move up/down, **Duplicate**, **Delete**, copy or paste one modifier's settings |
+
+### Common options
+
+| Modifier | Key options |
+|---|---|
+| **Bevel** | **Width** and **Width Mode** (how width is measured, or **Percent** of the face), **Segments** (more = rounder), **Profile** (0.25 = straight chamfer, 0.5 = round), **Limit Method** (**Angle**: only edges sharper than **Max Angle**), **Clamp Overlap** (stops bevels crossing), **Corner** (**Simple** or **Planar Patch**), **Strip Normals** (**Smooth** for soft shading), **Texture** layout |
+| **Array** | **Count** (includes the original), **Spacing** (**Fixed step**, **Relative to size**, **Fit distance**), **Axes** (volume or world), **Start / End Cap**, **Randomize** (offset, rotation, scale from a **Seed**) |
+| **Radial Array** | **Distribution** (**Full ring**, **Arc**, **Angle step**), **Axis**, **Radius**, **Rise per Step** (helix), **Rotate Copies** |
+| **Transform Array** | **Move** and **Turn °** applied again per copy |
+| **Mirror** | **Axis**, **Plane** (centre or a side), **Bisect** (cut at the plane so halves meet), **Flip**, **Readable Text** |
+| **Shear** | **Shear Axis**, **Along**, **Angle °** or **Factor**, **Pivot** |
+| **Smooth Shading** | **Max Angle**: faces meeting below it look smooth. 0 = flat |

@@ -5,16 +5,26 @@ All defaults. Change them in [Settings](Settings) → **Keyboard**.
 | Tools | |
 |---|---|
 | `T` `W` `E` `R` | Bounds, Move, Rotate, Scale |
+| `G` / `R` / `S` | Free grab, rotate, scale (then `X` `Y` `Z` to lock an axis) |
+| `O` | Object Select |
 | `Tab` | Object Mode / Edit Mode |
 | `Shift+Tab` | Face Select |
 | `1` `2` `3` | Vertex, Edge, Face (Edit Mode) |
 | `Shift+E` | Extrude faces |
+| `A` | Toggle brush Additive / Subtractive |
 | `Escape` | Cancel / deselect |
 | `Space` | [Play Mode](Play-Mode) |
 
+| Edit Mode | |
+|---|---|
+| `K` | Knife: add a vertex on an edge |
+| `Ctrl+R` | Loop cut |
+| `M` | Merge vertices |
+| `Backspace` / `Delete` | Delete / dissolve |
+
 | Edit | |
 |---|---|
-| `Ctrl+Z` / `Ctrl+Y` | Undo / Redo |
+| `Ctrl+Z` / `Ctrl+Y` (`Ctrl+Shift+Z`) | Undo / Redo |
 | `Ctrl+D` | Duplicate |
 | `Alt+drag` | Duplicate and move |
 | `Ctrl+C` / `Ctrl+V` | Copy / Paste |
@@ -24,12 +34,21 @@ All defaults. Change them in [Settings](Settings) → **Keyboard**.
 
 | View | |
 |---|---|
-| `F` | Frame selection |
-| `Shift+F` | Frame all views |
-| `,` / `.` | Smaller / larger snap step |
+| `F` / `Shift+F` | Frame selection / frame all views |
+| `1`–`6` | Solid, Wireframe, Flat, Wireframe Overlay, Clay, Overlap (Object Mode) |
+| Right mouse + `W` `A` `S` `D` `Q` `E` | Fly (`Shift` = faster) |
+| `,` / `.` | Smaller / larger snap step (`Shift` = 3 steps) |
+
+| Clip Plane | |
+|---|---|
+| `F` / `Enter` / `X` | Flip / Clip / Split |
+
+| Textures (Face Select) | |
+|---|---|
+| `G` / `R` / `S` | Move / rotate / scale the texture |
+| Hold `M` | Smear the texture while dragging |
 
 | Files | |
 |---|---|
-| `Ctrl+S` | Save |
-| `Ctrl+O` | Load |
+| `Ctrl+S` / `Ctrl+O` | Save / Load |
 | `Ctrl+Shift+E` | Export |
