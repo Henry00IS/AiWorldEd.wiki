@@ -11,8 +11,8 @@ Pick whole objects.
 | Select | **Click** an object. Click empty space to deselect |
 | Add to selection | `Shift+Click` |
 | Toggle one object | `Ctrl+Click` |
-| Select several | **Drag** a box |
+| Pick the object behind | **Click** the same spot again |
 | Clear selection | `Escape` |
-| Grab / rotate / scale freely | `G` / `R` / `S` |
+| Grab / rotate / scale freely | `G` / `R` / `S` (with a selection) |
 
-The tool bar next to it holds **Object Mode ▾**, the four transform modes (**Bounds** `T`, **Move** `W`, **Rotate** `E`, **Scale** `R`), the [Object](Object-Menu) menu and the [Align](Align) menu.
+The tool bar next to it holds **Object Mode ▾**, the four transform modes (**Bounds** `T`, **Move** `W`, **Rotate** `E`, **Scale**), the [Object](Object-Menu) menu and the [Align](Align) menu.

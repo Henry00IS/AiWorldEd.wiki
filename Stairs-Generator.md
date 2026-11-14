@@ -33,6 +33,8 @@ Fills a box with a straight flight of steps.
 | **Thickness / Tread Depth** | Slab thickness, or tread thickness when floating |
 | **Face Textures** | Own textures for **Top**, **Sides** and **Bottom** |
 | **Texture, Scale, Offset, Rotation** | How the texture sits on the steps |
-| **Operation** | **Add**, **Subtract** or **Intersect** (also `A`) |
+| **Keep Input** | Also pass the brushes it captures on to the modifiers below |
 
-> **Tip:** Set it to **Subtract** to cut a stairwell into solid ground.
+Add, subtract or intersect: use the **Additive**, **Subtractive** and **Intersecting** buttons in **Solid Model**, or press `A`.
+
+> **Tip:** Make it **Subtractive** to cut a stairwell into solid ground.

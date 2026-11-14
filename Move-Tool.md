@@ -7,7 +7,7 @@ Move objects along an axis.
 **Where:** viewport tool bar. **Shortcut:** `W`
 
 1. Select an object and press `W`.
-2. Drag an arrow: **red** X, **green** Y, **blue** Z.
+2. Drag an arrow: **red** X, **green** Y, **blue** Z. Drag the centre cube to move freely.
 
 **Free move:** press `G`, move the mouse, click to place.
 

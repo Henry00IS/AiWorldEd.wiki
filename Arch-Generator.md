@@ -16,11 +16,13 @@ Fills a box with an arch, a wall with an arched opening, or a tunnel.
 | **Span Along** | Which way the arch spans: X or Z |
 | **Shape** | **Round** half circle, or **Stretch to top** for a tall ellipse |
 | **Segments** | Smoothness of the curve. 32 = 64 per full circle |
-| **Sweep °** | How much of the half circle to build. 180 = full arch |
-| **Start From** | Where a partial sweep sits: **Centre**, **Left** or **Right** |
+| **Sweep °** | Voussoir ring only: how much of the half circle to build. 180 = full arch |
+| **Start From** | Where a partial sweep sits: **Centre**, **Left (on the ground)** or **Right (on the ground)** |
 | **Thickness** | Depth of the ring, or pier width for a wall |
-| **Cap Textures** | Own textures for flat **Top Faces** and **Bottom Faces** |
+| **Texture, Scale, Offset, Rotation** | How the texture sits on the arch |
 | **Smooth Shading** | Curved faces below this angle look smooth. 0 = faceted |
-| **Operation** | **Add**, **Subtract** or **Intersect** (also `A`) |
+| **Keep Input** | Also pass the brushes it captures on to the modifiers below |
 
-> **Tip:** Pick **Tunnel** and set it to **Subtract** to cut an arched doorway through a wall.
+Add, subtract or intersect: use the **Additive**, **Subtractive** and **Intersecting** buttons in **Solid Model**, or press `A`.
+
+> **Tip:** Pick **Tunnel** and make it **Subtractive** to cut an arched doorway through a wall.

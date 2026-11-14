@@ -4,7 +4,7 @@ Change how a viewport draws your level.
 
 ![Cycling shading modes](images/shading-modes.gif)
 
-**Where:** buttons in each viewport header. **Shortcuts:** `1`–`6` in Object Mode.
+**Where:** buttons in each viewport header (Solid, Wireframe, Flat, Clay, Overlap). **Shortcuts:** `1`–`6` in Object Mode. Wireframe Overlay has no button, only `4`.
 
 | Mode | Key | Use it to |
 |---|---|---|

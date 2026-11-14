@@ -10,8 +10,11 @@ Switch between one, two, three or four views.
 |---|---|
 | **Quad View** | Top, Front, Side and Perspective |
 | **Single Perspective** | One big 3D view |
-| **Dual** / **Triple** | Two or three views |
-| **+** | Add your own workspace, or **Duplicate Current** |
+| **Dual** | Top and Perspective |
+| **Triple** | Top, Front and Perspective |
+| **+** | Add one of these layouts, or **Duplicate Current** |
+
+Double-click a tab to rename it, middle-click to close it, drag to reorder.
 
 | In a view header | What it does |
 |---|---|

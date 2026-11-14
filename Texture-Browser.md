@@ -8,7 +8,7 @@ Pick a texture and paint it onto faces.
 
 1. Click **Open Project Folder…** once. The images in that folder become your textures. See [Project Folder](Project-Folder).
 2. Select faces with [Face Select](Face-Select).
-3. Click a texture.
+3. Click a texture. With whole objects selected instead, the texture goes on all their faces.
 
 | Control | What it does |
 |---|---|

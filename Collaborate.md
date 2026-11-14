@@ -7,16 +7,18 @@ Build the same level together in real time.
 **Where:** **Collaborate** menu, or the **Online** button in the status bar.
 
 1. **Create Room…**: give it a name, pick who can see and edit it, click **Create**.
-2. Share the room with **Copy link** (and the password for a private room).
-3. Others open **Browse Rooms…** and click **Join**.
+2. Others open **Browse Rooms…**, find the room and click **Join**.
+3. A private room needs its password: use **Copy** next to the password field and send it to them.
 
 | Command | What it does |
 |---|---|
 | **Browse Rooms…** | List open rooms. Search by room or owner |
 | **Create Room…** | Start a room with your current scene |
+| **Leave Room** | Leave the room, stay online |
 | **Room Chat** | Chat, react with emoji and share files |
-| **Collaboration Settings…** | Your display name and the server |
-| **Leave Room** / **Disconnect** | Go offline |
+| **Level History…** | Restore an earlier save of the level |
+| **Collaboration Settings…** | Your name and the server URL |
+| **Disconnect** / **Connect** | Go offline / online |
 
 | Room option | What it means |
 |---|---|

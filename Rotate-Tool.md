@@ -7,7 +7,7 @@ Turn objects around an axis.
 **Where:** viewport tool bar. **Shortcut:** `E`
 
 1. Select an object and press `E`.
-2. Drag a ring. Each color matches its axis: **red** X, **green** Y, **blue** Z.
+2. Drag a ring. Each color matches its axis: **red** X, **green** Y, **blue** Z. Drag the centre disc to turn around the view direction.
 
 **Free rotate:** press `R`, move the mouse, click to place.
 

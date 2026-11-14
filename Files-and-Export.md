@@ -8,12 +8,12 @@ Save, load, import and export your level.
 
 | Command | Shortcut | What it does |
 |---|---|---|
-| **New** | | Start an empty scene (asks first) |
+| **New** | | Start a new scene with the starter brush (asks first) |
 | **Save / Save As…** | `Ctrl+S` | Save the level as a scene file |
 | **Load…** | `Ctrl+O` | Open a saved level |
 | **Recent** | | Reopen a recent level |
 | **Level History…** | | Restore an earlier save |
-| **Import** | | Bring in Valve maps (`.vmf`), OBJ, glTF / GLB and FBX |
+| **Import** | | Bring in Valve maps (`.vmf`), OBJ, GLB and FBX |
 | **Export…** | `Ctrl+Shift+E` | Write the level as FBX, glTF, GLB or OBJ |
 
 ![Import submenu](images/menu-file-import.png)

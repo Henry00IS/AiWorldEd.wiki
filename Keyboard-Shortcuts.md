@@ -4,8 +4,8 @@ All defaults. Change them in [Settings](Settings) → **Keyboard**.
 
 | Tools | |
 |---|---|
-| `T` `W` `E` `R` | Bounds, Move, Rotate, Scale |
-| `G` / `R` / `S` | Free grab, rotate, scale (then `X` `Y` `Z` to lock an axis) |
+| `T` `W` `E` | Bounds, Move, Rotate |
+| `G` / `R` / `S` | Free grab, rotate, scale with a selection (then `X` `Y` `Z` to lock an axis) |
 | `O` | Object Select |
 | `Tab` | Object Mode / Edit Mode |
 | `Shift+Tab` | Face Select |
@@ -19,8 +19,8 @@ All defaults. Change them in [Settings](Settings) → **Keyboard**.
 |---|---|
 | `K` | Knife: add a vertex on an edge |
 | `Ctrl+R` | Loop cut |
-| `M` | Merge vertices |
-| `Backspace` / `Delete` | Delete / dissolve |
+| `M` | Merge menu |
+| `Backspace` or `X` / `Delete` | Delete / dissolve |
 
 | Edit | |
 |---|---|
@@ -36,7 +36,7 @@ All defaults. Change them in [Settings](Settings) → **Keyboard**.
 |---|---|
 | `F` / `Shift+F` | Frame selection / frame all views |
 | `1`–`6` | Solid, Wireframe, Flat, Wireframe Overlay, Clay, Overlap (Object Mode) |
-| Right mouse + `W` `A` `S` `D` `Q` `E` | Fly (`Shift` = faster) |
+| Right mouse + `W` `A` `S` `D` `Q` `E` | Fly in a Perspective view (`Shift` = faster) |
 | `,` / `.` | Smaller / larger snap step (`Shift` = 3 steps) |
 
 | Clip Plane | |
