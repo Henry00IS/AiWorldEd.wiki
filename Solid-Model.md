@@ -18,7 +18,7 @@ Build levels from box brushes. **Additive** brushes add solid space; **Subtracti
 | **To First / To Last** | Brushes apply in order. Move this one to the start or end |
 | **+ Box Brush** | Adds a new box brush |
 | **+Column / +Stairs / +Arch** | Adds a [Column](Column-Generator), [Stairs](Stairs-Generator) or [Arch](Arch-Generator) |
-| **Inverted World** | Starts the model solid, so subtractive brushes carve out rooms |
+| **Inverted World** | Starts the model solid, so subtractive brushes carve out rooms. Pair it with a **Subtractive** brush: either one alone shows nothing |
 
 The level updates live while you move brushes.
 
