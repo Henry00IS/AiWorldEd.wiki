@@ -6,7 +6,7 @@ AiWorldEd runs in your browser. **[Open the editor](https://Henry00IS.github.io/
 
 | Area | What it is |
 |---|---|
-| **Top toolbar** | Menus, undo/redo, snapping, panels |
+| **Top toolbar** | Menus, undo/redo, snapping, panels, **Documentation** (opens this wiki), [MCP](MCP-Server) |
 | **Viewports** | Top, Front, Side and Perspective views |
 | **Viewport tools** | Select, Face, Clip and Grid tools plus transform modes |
 | **Hierarchy** | Every object in the scene |

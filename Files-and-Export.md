@@ -16,6 +16,8 @@ Save, load, import and export your level.
 | **Import** | | Bring in Valve maps (`.vmf`), OBJ, GLB and FBX |
 | **Export…** | `Ctrl+Shift+E` | Write the level as FBX, glTF, GLB or OBJ |
 
+You can also drop an `.aiworld` level file onto the editor to open it.
+
 ![Import submenu](images/menu-file-import.png)
 
 ### Export options
@@ -32,4 +34,4 @@ Save, load, import and export your level.
 
 ### Level History
 
-Your level is saved as you work. **Autosaves** protect you from a crash; snapshots are kept for 14 days. Click **Restore** to go back. **Star** a save to keep it forever.
+Your level is saved as you work. **Autosaves** protect you from a crash; snapshots are kept for 14 days. Click **Restore** (or double-click a save) to go back; leave a [room](Collaborate) first. **Star** a save to keep it forever.

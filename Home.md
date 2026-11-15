@@ -22,4 +22,4 @@ Quick, visual guides for **AiWorldEd**, the 3D level editor that runs in your br
 [Texture Browser](Texture-Browser) · [UV Editor](UV-Editor)
 
 ### Play & Files
-[Play Mode](Play-Mode) · [Project Folder](Project-Folder) · [Files & Export](Files-and-Export) · [Collaborate](Collaborate) · [Settings](Settings)
+[Play Mode](Play-Mode) · [Project Folder](Project-Folder) · [Files & Export](Files-and-Export) · [Collaborate](Collaborate) · [MCP Server](MCP-Server) · [Settings](Settings)

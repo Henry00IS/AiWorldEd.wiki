@@ -10,6 +10,8 @@ Pick a texture and paint it onto faces.
 2. Select faces with [Face Select](Face-Select).
 3. Click a texture. With whole objects selected instead, the texture goes on all their faces.
 
+Or drag a texture from the browser onto a brush face in any viewport: only that face gets it, and your selection stays as it is.
+
 | Control | What it does |
 |---|---|
 | **Search textures** | Filters by name |

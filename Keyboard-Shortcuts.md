@@ -13,13 +13,19 @@ All defaults. Change them in [Settings](Settings) → **Keyboard**.
 | `Shift+E` | Extrude faces |
 | `A` | Toggle brush Additive / Subtractive |
 | `Escape` | Cancel / deselect |
-| `Space` | [Play Mode](Play-Mode) |
+| `Space` | [Play Mode](Play-Mode) (inside: wheel or `1`–`4` picks a toy) |
 
 | Edit Mode | |
 |---|---|
 | `K` | Knife: add a vertex on an edge |
 | `Ctrl+R` | Loop cut |
 | `M` | Merge menu |
+| `I` | Inset faces (meshes) |
+| `Ctrl+A` / `Alt+A` | Select all / none |
+| `Ctrl+I` | Invert selection |
+| `Ctrl+]` / `Ctrl+[` | Select more / less |
+| `Ctrl+L` | Select linked |
+| `Alt+L` / `Alt+R` | Select loop / ring |
 | `Backspace` or `X` / `Delete` | Delete / dissolve |
 
 | Edit | |

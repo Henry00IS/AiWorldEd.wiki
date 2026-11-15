@@ -25,6 +25,12 @@ Boxes that change the brushes inside them: bevel, repeat, mirror, lean or smooth
 
 ![Array volume](images/array-volume.png)
 
+### Modifiers on one brush or group
+
+No volume needed: select a single brush or CSG group and use **Add Modifier** in its **Modifiers** section. The modifiers work on that object only. **⋯ → Bake to Brushes** makes it real and clears the stack.
+
+![Adding a Bevel to a brush](images/brush-modifiers.gif)
+
 ### Stack controls
 
 | Control | What it does |

@@ -45,4 +45,5 @@
 - [Project Folder](Project-Folder)
 - [Files & Export](Files-and-Export)
 - [Collaborate](Collaborate)
+- [MCP Server](MCP-Server)
 - [Settings](Settings)

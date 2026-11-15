@@ -15,8 +15,8 @@ Build the same level together in real time.
 | **Browse Rooms…** | List open rooms. Search by room or owner |
 | **Create Room…** | Start a room with your current scene |
 | **Leave Room** | Leave the room, stay online |
-| **Room Chat** | Chat, react with emoji and share files |
-| **Level History…** | Restore an earlier save of the level |
+| **Room Chat** | Chat, react with emoji and share files. Unread messages show as a red number on the browser tab |
+| **Level History…** | Restore an earlier save (only outside a room) |
 | **Collaboration Settings…** | Your name and the server URL |
 | **Disconnect** / **Connect** | Go offline / online |
 
