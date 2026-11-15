@@ -23,6 +23,7 @@
 **Modeling**
 - [Solid Model](Solid-Model)
 - [Column Generator](Column-Generator)
+- [Curve Editor](Curve-Editor)
 - [Stairs Generator](Stairs-Generator)
 - [Arch Generator](Arch-Generator)
 - [CSG Operations](CSG-Operations)

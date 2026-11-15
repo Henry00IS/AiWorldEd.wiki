@@ -14,6 +14,6 @@ Pick one folder on disk as your project. The editor shows its files, reads textu
 |---|---|
 | **Search project** | Find files by name |
 | Folder tree | Browse sub-folders. Images become [textures](Texture-Browser) |
-| **Curves** | Profiles saved from the [Column](Column-Generator) curve editor |
+| **Curves** | Profiles saved from the [Curve Editor](Curve-Editor) |
 | **Reopen "name"** | Continue with the last folder |
 | **Close Project** | Stop using the folder |

@@ -8,11 +8,11 @@ Fills a box with a turned column, post or pillar.
 
 1. Click **+Column**. A column volume appears.
 2. Resize the box with the [Bounds Tool](Bounds-Tool). The column refits to it.
-3. Click **Profile** to open the curve editor. Pick from **Presets…** (Doric, Tuscan, Solomonic, bedposts, bottles and 100+ more) or drag the points to draw your own.
+3. Click **Profile** to open the [Curve Editor](Curve-Editor). Pick from **Presets…** (Doric, Tuscan, Solomonic, bedposts, bottles and 100+ more) or drag the points to draw your own.
 
 | Option | What it does |
 |---|---|
-| **Profile** | The outline from bottom (left) to top (right). Click it to edit the curve |
+| **Profile** | The outline from bottom (left) to top (right). Click it to open the [Curve Editor](Curve-Editor). **Base** / **Top** under it switch the fixed-height markers |
 | **Sides** | Number of sides on round sections (4 to 32) |
 | **Depth / width** | Squashes the column front to back. Round becomes oval |
 | **Fixed Base / Top Height** | Keeps the base or capital the same height when you resize |
@@ -27,4 +27,4 @@ Fills a box with a turned column, post or pillar.
 
 Add, subtract or intersect: use the **Additive**, **Subtractive** and **Intersecting** buttons in **Solid Model**, or press `A`.
 
-**In the profile editor:** each segment can be **Round**, **Square**, **Polygon**, **Cross**, **Bar** or **Stadium**, with its own **Rotation °** and **Twist °** (twisted columns). Use **Mirror**, **Flip**, **Straighten**, **Flatten**, **Snap** and **Save / Load** (`.aicurve`) from its toolbar.
+**In the profile editor:** sections, twist, presets, markers and more: see **[Curve Editor](Curve-Editor)**.
