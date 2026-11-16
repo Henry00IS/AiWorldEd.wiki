@@ -4,8 +4,6 @@ AiWorldEd runs in your browser. **[Open the editor](https://Henry00IS.github.io/
 
 ![From startup to a playable room](images/getting-started.gif)
 
-![Editor overview](images/editor-overview.png)
-
 | Area | What it is |
 |---|---|
 | **Top toolbar** | Menus, undo/redo, snapping, panels, **Documentation** (opens this wiki), [MCP](MCP-Server) |
