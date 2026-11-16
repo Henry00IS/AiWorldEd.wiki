@@ -13,7 +13,7 @@ Quick, visual guides for **AiWorldEd**, the 3D level editor that runs in your br
 [Object Select](Object-Select) · [Bounds Tool](Bounds-Tool) · [Move Tool](Move-Tool) · [Rotate Tool](Rotate-Tool) · [Scale Tool](Scale-Tool) · [Duplicate](Duplicate) · [Snapping](Snapping) · [Align](Align) · [Object Menu](Object-Menu) · [Grid Tool](Grid-Tool)
 
 ### Modeling
-[Solid Model](Solid-Model) · [Column Generator](Column-Generator) · [Curve Editor](Curve-Editor) · [Stairs Generator](Stairs-Generator) · [Arch Generator](Arch-Generator) · [CSG Operations](CSG-Operations) · [Primitives](Primitives) · [Terrain](Terrain) · [Modifier Volumes](Modifier-Volumes)
+[Solid Model](Solid-Model) · [Shape Generators](Shape-Generators) · [Column Generator](Column-Generator) · [Curve Editor](Curve-Editor) · [Stairs Generator](Stairs-Generator) · [Arch Generator](Arch-Generator) · [Blast Hole](Blast-Hole) · [CSG Operations](CSG-Operations) · [Primitives](Primitives) · [Terrain](Terrain) · [Modifier Volumes](Modifier-Volumes) · [Physics Shatter](Physics-Shatter)
 
 ### Faces & Editing
 [Edit Mode](Edit-Mode) · [Face Select](Face-Select) · [Extrude](Extrude) · [Clip Plane](Clip-Plane)

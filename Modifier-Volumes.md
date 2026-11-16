@@ -1,6 +1,6 @@
 # Modifier Volumes
 
-Boxes that change the brushes inside them: bevel, repeat, mirror, lean or smooth. Your brushes stay as they are; **Bake to Brushes** makes the result permanent.
+Boxes that change the brushes inside them: bevel, repeat, mirror, lean, smooth or shatter. Your brushes stay as they are; **Bake to Brushes** makes the result permanent.
 
 **Where:** **Add → Brushes**.
 
@@ -8,7 +8,7 @@ Boxes that change the brushes inside them: bevel, repeat, mirror, lean or smooth
 
 1. Add a volume and place it over your brushes.
 2. Select the volume. Its **stack** shows in Properties.
-3. Click **Add Modifier** to stack more, e.g. Bevel, then Mirror. They run top to bottom.
+3. Click **Add Modifier** to stack more, e.g. Bevel, then Mirror. They run top to bottom. The menu lists **Duplicate** modifiers (Linear Array, Radial Array, Transform Array, Mirror) and **Finish** modifiers (Shear, Bevel, Smooth Shading, Physics Shatter).
 
 ![Bevel volume](images/bevel-volume.png)
 
@@ -21,6 +21,7 @@ Boxes that change the brushes inside them: bevel, repeat, mirror, lean or smooth
 | **Mirror** | Adds a mirrored copy |
 | **Shear** | Leans content along one axis |
 | **Smooth Shading** | Smooths curved surfaces without changing shape |
+| **Physics Shatter** | Breaks content into pieces and blasts them apart: see [Physics Shatter](Physics-Shatter) |
 | **Modifier Volume** | Empty stack: build your own |
 
 ![Array volume](images/array-volume.png)
@@ -38,6 +39,7 @@ No volume needed: select a single brush or CSG group and use **Add Modifier** in
 | **Capture** | **Whole Groups** copies a group with all its brushes; **Single Brushes** works brush by brush |
 | **⋯ menu** | **Bake to Brushes** (make it real geometry), **Copy All Modifiers**, **Paste Modifiers**, **Unfold All**, **Fold All** |
 | **Card menu** | **Move up**, **Move down**, **Move to top**, **Move to bottom**, **Duplicate**, **Delete**, **Copy**, **Paste Settings** |
+| **Card header** | Drag it to reorder, click it to fold. 👁 shows or mutes the modifier |
 
 ### Common options
 

@@ -6,7 +6,7 @@ Walk through your level as a player to test it.
 
 **Where:** any Perspective view. **Shortcut:** `Space`
 
-1. Optional: drag the 🧍 figurine from the Perspective header onto the floor to set the start point. Click it to clear.
+1. Optional: drag the 🧍 figurine from the Perspective header onto the floor to set the start point. Click it to clear. Without it you start where the camera is.
 2. Hover a Perspective view and press `Space`.
 3. Press `Escape` to return to the editor.
 

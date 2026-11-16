@@ -4,9 +4,9 @@ Make objects bigger or smaller from their centre.
 
 ![Scaling an object](images/scale-tool.gif)
 
-**Where:** viewport tool bar, **Scale** button.
+**Where:** viewport tool bar, **Scale** button. **Shortcut:** `P`
 
-1. Select an object and click **Scale**.
+1. Select an object and press `P` (or click **Scale**).
 2. Drag a handle to scale one axis, or the centre to scale evenly.
 
 **Free scale:** press `S`, move the mouse, click to place.

@@ -4,9 +4,9 @@ Fills a box with an arch, a wall with an arched opening, or a tunnel.
 
 ![Adding an arch](images/arch-generator.gif)
 
-**Where:** select the solid model (or a brush) → Properties → **Solid Model → +Arch**.
+**Where:** select the solid model (or a brush) → Properties → **Solid Model → Add Shape → Arch**.
 
-1. Click **+Arch**. An arch volume appears.
+1. Click **Arch**. An arch volume appears.
 2. Resize the box with the [Bounds Tool](Bounds-Tool). The arch refits to it.
 3. Choose a **Style** and adjust the options.
 
@@ -23,6 +23,6 @@ Fills a box with an arch, a wall with an arched opening, or a tunnel.
 | **Smooth Shading** | Curved faces below this angle look smooth. 0 = faceted |
 | **Keep Input** | Also pass the brushes it captures on to the modifiers below |
 
-Add, subtract or intersect: use the **Additive**, **Subtractive** and **Intersecting** buttons in **Solid Model**, or press `A`.
+Add, subtract or intersect: use the **Additive**, **Subtractive** and **Intersecting** buttons in **Solid Model**, or press `A`. **Convert to Brush** turns it into plain brushes.
 
 > **Tip:** Pick **Tunnel** and make it **Subtractive** to cut an arched doorway through a wall.

@@ -22,14 +22,17 @@
 
 **Modeling**
 - [Solid Model](Solid-Model)
+- [Shape Generators](Shape-Generators)
 - [Column Generator](Column-Generator)
 - [Curve Editor](Curve-Editor)
 - [Stairs Generator](Stairs-Generator)
 - [Arch Generator](Arch-Generator)
+- [Blast Hole](Blast-Hole)
 - [CSG Operations](CSG-Operations)
 - [Primitives](Primitives)
 - [Terrain](Terrain)
 - [Modifier Volumes](Modifier-Volumes)
+- [Physics Shatter](Physics-Shatter)
 
 **Faces & Editing**
 - [Edit Mode](Edit-Mode)

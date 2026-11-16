@@ -4,7 +4,7 @@ All defaults. Change them in [Settings](Settings) → **Keyboard**.
 
 | Tools | |
 |---|---|
-| `T` `W` `E` | Bounds, Move, Rotate |
+| `T` `W` `E` `P` | Bounds, Move, Rotate, Scale (Object Mode) |
 | `G` / `R` / `S` | Free grab, rotate, scale with a selection (then `X` `Y` `Z` to lock an axis) |
 | `O` | Object Select |
 | `Tab` | Object Mode / Edit Mode |
@@ -20,7 +20,11 @@ All defaults. Change them in [Settings](Settings) → **Keyboard**.
 | `K` | Knife: add a vertex on an edge |
 | `Ctrl+R` | Loop cut |
 | `M` | Merge menu |
+| `E` | Extrude faces (edges in Edge mode, meshes) |
 | `I` | Inset faces (meshes) |
+| `Ctrl+B` | Bevel edges (meshes) |
+| `J` | Connect vertices (meshes) |
+| `Shift+D` / `Y` | Duplicate / split faces (meshes) |
 | `Ctrl+A` / `Alt+A` | Select all / none |
 | `Ctrl+I` | Invert selection |
 | `Ctrl+]` / `Ctrl+[` | Select more / less |
