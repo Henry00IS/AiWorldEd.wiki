@@ -13,7 +13,7 @@ All defaults. Change them in [Settings](Settings) → **Keyboard**.
 | `Shift+E` | Extrude faces |
 | `A` | Toggle brush Additive / Subtractive |
 | `Escape` | Cancel / deselect |
-| `Space` | [Play Mode](Play-Mode) (inside: wheel or `1`–`4` picks a toy) |
+| `Space` | [Play Mode](Play-Mode) (inside: `1`–`5` picks a toy, `5` is the keyboard) |
 
 | Edit Mode | |
 |---|---|
