@@ -16,7 +16,7 @@ Walk through your level as a player to test it.
 | Jump | `Space` |
 | Look | Mouse |
 | First / third person | **Right mouse** |
-| Pick a toy | `1` empty hands · `2` tennis ball · `3` soccer ball · `4` paper plane · `5` keyboard. In first person also the mouse wheel |
+| Pick a toy | `1` empty hands · `2` tennis ball · `3` soccer ball · `4` paper plane · `5` keyboard · `6` grapple beam. In first person also the mouse wheel |
 | Throw | Hold **left mouse** to wind up, release to throw (longer = harder) |
 | Zoom (third person) | Mouse wheel |
 
@@ -26,6 +26,7 @@ Walk through your level as a player to test it.
 | **Soccer ball** | Put down in front of you; run into it to kick it |
 | **Paper plane** | Thrown gently and glides |
 | **Keyboard** | A playable keyboard on a stand. See below |
+| **Grapple beam** | Hooks onto the level and pulls you there. See below |
 
 You start with empty hands. You can have up to 4 balls and planes out; a fifth replaces your oldest. In a [room](Collaborate), others see your toys and hear your keyboard.
 
@@ -42,4 +43,18 @@ Press `5`, then **left click** to put the keyboard down in front of you. You sta
 | Instrument | `←` / `→`: Sine, Square, Triangle, Organ, Piano, Choir, Strings, Strings + Piano. Your pick is remembered |
 | Octave | `↑` / `↓` |
 
-The status bar shows the instrument and octave. While the keyboard is out, the number keys play notes, so put it away (click) before pressing `1`–`5`.
+The status bar shows the instrument and octave. While the keyboard is out, the number keys play notes, so put it away (click) before pressing `1`–`6`.
+
+### Grapple beam
+
+![Hooking a wall and climbing over it](images/play-grapple.gif)
+
+Press `6`. The crosshair lights up blue when what you aim at is in reach.
+
+| Action | Input |
+|---|---|
+| Hook and pull | Hold **left mouse** on a wall, floor or ceiling; you swing toward it |
+| Fly | Let go; you keep your speed |
+| Climb | Hold `Space` while hooked on a wall to climb up and over its top |
+
+In third person the camera moves over your right shoulder while the grapple is picked.
