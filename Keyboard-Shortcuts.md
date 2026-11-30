@@ -58,6 +58,21 @@ All defaults. Change them in [Settings](Settings) → **Keyboard**.
 | `G` / `R` / `S` | Move / rotate / scale the texture |
 | Hold `M` | Smear the texture while dragging |
 
+| Edit handles (after **Edit**, see [Path](Path)) | |
+|---|---|
+| `Ctrl+Click` | Add a path point |
+| `Delete` | Remove the selected path points |
+| `X` `Y` `Z` | Lock a path drag to one axis |
+| Hold `Shift` while dragging | Flip grid snapping |
+| `Escape` | Back to Bounds |
+
+| [Solid Script](Solid-Script) editor | |
+|---|---|
+| `Ctrl+F5` / `F5` / `F10` / `Shift+F5` | Start / Debug / Step / Stop |
+| `F9` | Breakpoint on the current line |
+| `F4` or `Ctrl+/` | Turn lines off / on |
+| `Ctrl+F` | Search commands |
+
 | Files | |
 |---|---|
 | `Ctrl+S` / `Ctrl+O` | Save / Load |

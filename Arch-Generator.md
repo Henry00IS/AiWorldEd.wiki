@@ -12,12 +12,12 @@ Fills a box with an arch, a wall with an arched opening, or a tunnel.
 
 | Option | What it does |
 |---|---|
-| **Style** | **Voussoir ring** (arch of stones), **Wall with opening** or **Tunnel** |
-| **Span Along** | Which way the arch spans: X or Z |
-| **Shape** | **Round** half circle, or **Stretch to top** for a tall ellipse |
+| **Style** | **Voussoir Ring** (arch of stones), **Wall With Opening** or **Tunnel** |
+| **Span Along** | Which way the arch spans: **Along X** or **Along Z** |
+| **Shape** | **Round** half circle, or **Stretch To Top** for a tall ellipse |
 | **Segments** | Smoothness of the curve. 32 = 64 per full circle |
-| **Sweep °** | Voussoir ring only: how much of the half circle to build. 180 = full arch |
-| **Start From** | Where a partial sweep sits: **Centre**, **Left (on the ground)** or **Right (on the ground)** |
+| **Sweep °** | Voussoir Ring only: how much of the half circle to build. 180 = full arch |
+| **Start From** | Where a partial sweep sits: **Center**, **Left (on the ground)** or **Right (on the ground)** |
 | **Thickness** | Depth of the ring, or pier width for a wall |
 | **Texture, Scale, Offset, Rotation** | How the texture sits on the arch |
 | **Smooth Shading** | Curved faces below this angle look smooth. 0 = faceted |

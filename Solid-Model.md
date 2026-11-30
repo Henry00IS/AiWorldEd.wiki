@@ -25,11 +25,13 @@ Build levels from brushes. **Additive** brushes add solid space; **Subtractive**
 | Icon | Adds |
 |---|---|
 | **Box Brush** / **Wedge Brush** | A plain box or ramp brush |
-| **Cylinder, Cone, Sphere, Capsule, Torus, Pipe, Pyramid, Prism, Hollow Box** | [Shape Generators](Shape-Generators) |
+| **Cylinder, Cone, Sphere, Capsule, Torus, Pipe, Pyramid, Prism, Rhombicuboctahedron, Icosphere, Hollow Box** | [Shape Generators](Shape-Generators) |
 | **Column** | [Column Generator](Column-Generator) |
 | **Stairs** / **Curved Stairs** | [Stairs Generator](Stairs-Generator) |
 | **Arch** | [Arch Generator](Arch-Generator) |
 | **Blast Hole** | [Blast Hole](Blast-Hole) |
+| **Solid Script** | A shape built by a [Solid Script](Solid-Script) |
+| **Path** | A [Path](Path) object that Solid Script shapes can follow |
 
 Generators stay editable: resize the box and the shape refits. **Convert to Brush** (in the generator's Properties) replaces it with the plain brushes it builds, so you can edit each by hand. Undo brings the generator back.
 

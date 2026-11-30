@@ -1,6 +1,6 @@
 # Shape Generators
 
-Round and angled shapes that fill a box: cylinder, cone, sphere, capsule, torus, pipe, pyramid, prism and hollow box. They stay editable until you convert them.
+Round and angled shapes that fill a box: cylinder, cone, sphere, capsule, torus, pipe, pyramid, prism, rhombicuboctahedron, icosphere and hollow box. They stay editable until you convert them.
 
 ![Shape generators](images/shape-generators.png)
 
@@ -20,7 +20,11 @@ Round and angled shapes that fill a box: cylinder, cone, sphere, capsule, torus,
 | **Pipe** | **Sides** · **Wall Thickness** in metres · **Sweep Angle**: below 360 makes a curved wall or tunnel lining |
 | **Pyramid** | **Top Size**: 0 = pointed, higher cuts it flat, 1 = box |
 | **Prism** | **Sides**: 3 = gable roof, 6 = hexagon · **Axis**: **Along Z**, **Along X** or **Upright** |
+| **Rhombicuboctahedron** | A cube with its edges and corners cut off at 45° · **Precision**: **Grid Aligned** keeps every corner on the grid, **Precise** is the true shape with square faces |
+| **Icosphere** | A sphere of even triangles · **Subdivisions** 1 to 4: 1 = 20 triangles, each step splits every triangle into four |
 | **Hollow Box** | **Wall Thickness** for walls, floor and ceiling · **Open Top** leaves the ceiling out |
+
+![Icosphere and rhombicuboctahedron](images/shape-polyhedra.png)
 
 ### Texture and shading options
 

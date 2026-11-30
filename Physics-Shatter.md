@@ -15,7 +15,7 @@ Breaks brushes into pieces and blasts them apart with real physics. **Simulate**
 | **Shatter** | On breaks the brushes. Off keeps each brush whole and just knocks it over, to collapse what you built |
 | **Material** | **Glass**, **Tempered Glass**, **Stone**, **Concrete**, **Wood**, **Ceramic**, **Plaster**, **Brick** or **Custom**. Sets how cracks run and how pieces bounce |
 | **Crack Size** | Typical piece size in metres. Smaller = more pieces |
-| **Cracks** | **2D Through Thickness** (flat pieces, like a pane) or **3D Chunks** |
+| **Cracks** | **Pattern Default** (as the material cracks), **2D Through Thickness** (flat pieces, like a pane) or **3D Chunks** |
 | **Brick Length / Height** (Brick) | Size of each brick |
 | **Inside Texture** | Texture of the newly opened crack faces. Default uses the brush's texture |
 | **Strength / Radius** | How hard the blast throws, and how far it reaches. With bricks, those farther away stay in the wall |

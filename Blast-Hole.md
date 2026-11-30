@@ -21,7 +21,7 @@ Punches a ragged, broken hole through a wall. Change the **Seed** for a new shap
 | **Spikes / Spike Length** (Bricks) | Number of spikes around the hole, and how deep the notches between them cut |
 | **Roughness** | How deep the jags cut in (Bricks: how uneven the spikes are) |
 | **Edge Detail** | Finer teeth and chips on the edge |
-| **Brick Length / Brick Height / Bond** (Bricks) | Brick size and row pattern (**Running**, **Third Bond**, **Stack Bond**). Match Physics Shatter to line up |
+| **Brick Length / Brick Height / Bond** (Bricks) | Brick size and row pattern (**Running (half brick)**, **Third Bond**, **Stack Bond**). Match Physics Shatter to line up |
 | **Jut Chance** (Bricks) | Chance an edge brick only loses its front, so its back juts into the hole |
 | **Texture, Scale, Offset, Rotation** | Texture of the pieces and how it sits |
 | **Use Wall Texture** | Copies the texture of the wall the box sits in |

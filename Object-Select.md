@@ -15,4 +15,4 @@ Pick whole objects.
 | Clear selection | `Escape` |
 | Grab / rotate / scale freely | `G` / `R` / `S` (with a selection) |
 
-The tool bar next to it holds **Object Mode ▾**, the four transform modes (**Bounds** `T`, **Move** `W`, **Rotate** `E`, **Scale**), the [Object](Object-Menu) menu and the [Align](Align) menu.
+The tool bar next to it holds **Object Mode ▾**, the four transform modes (**Bounds** `T`, **Move** `W`, **Rotate** `E`, **Scale** `P`), the [Object](Object-Menu) menu and the [Align](Align) menu.

@@ -23,13 +23,13 @@ Fills a box with a straight flight of steps.
 
 | Option | What it does |
 |---|---|
-| **Ascend** | Direction the stairs climb (+X, −X, +Z, −Z) |
+| **Ascend** | Direction the stairs climb: **Right**, **Left**, **Front** or **Back** |
 | **Steps By** | **Target Rise** (step height) or **Step Count** |
 | **Target Rise / Steps** | Step height in metres, or number of steps |
 | **Landing** | Extra depth of the top step |
 | **Nosing** | How far each tread overhangs the step below. 0 = plain |
 | **Nose Height / Nose Bevel / Edge Chamfer** | Shape of the tread's front edge |
-| **Underside** | **Sloped Slab**, **Solid to Floor** or **Floating Treads** |
+| **Underside** | **Sloped Slab**, **Solid To Floor** or **Floating Treads** |
 | **Thickness / Tread Depth** | Slab thickness, or tread thickness when floating |
 | **Face Textures** | Own textures for **Top**, **Sides** and **Bottom** |
 | **Texture, Scale, Offset, Rotation** | How the texture sits on the steps |
@@ -38,6 +38,12 @@ Fills a box with a straight flight of steps.
 Add, subtract or intersect: use the **Additive**, **Subtractive** and **Intersecting** buttons in **Solid Model**, or press `A`. **Convert to Brush** turns it into plain brushes.
 
 > **Tip:** Make it **Subtractive** to cut a stairwell into solid ground.
+
+### Edit handles
+
+Select the stairs and click **Edit** at their center (Bounds tool). Drag the **Landing** handle to deepen the top step, or the **Target Rise** handle (when **Steps By** is **Target Rise**) to change the step height. Handles snap to the grid (`Shift` flips snapping); click one without moving to type a value, then `Enter`. `Escape` returns to Bounds.
+
+![Dragging the Landing and Target Rise handles](images/stairs-edit.gif)
 
 ### Curved Stairs
 
@@ -48,7 +54,7 @@ Add, subtract or intersect: use the **Additive**, **Subtractive** and **Intersec
 | **Steps** | Number of steps; the last one reaches the top of the box |
 | **Sweep Angle** | How far the flight turns, in degrees. Over 360 winds into a spiral |
 | **Inner Radius** | Inner edge relative to the outer. 0 = steps meet in the middle, around a pole |
-| **Direction** | **Counter-Clockwise** or **Clockwise** going up, seen from above |
+| **Direction** | **Counter Clockwise** or **Clockwise** going up, seen from above |
 | **Step Detail** | Pieces along each step's curve. More = rounder outer wall |
 | **Fill To Floor** | On fills each step down to the floor (or the turn below). Off makes floating steps of **Step Thickness** |
 | **Texture** options | As for [Shape Generators](Shape-Generators): texture, scale, offset, rotation, **Cap Textures**, **Smooth Shading** |

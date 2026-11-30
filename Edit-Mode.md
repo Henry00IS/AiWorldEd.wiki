@@ -64,6 +64,7 @@ These work on meshes ([Primitives](Primitives) or imported models). Brushes are 
 | **Flip Faces** (Face) | | Turn the faces to face the other way |
 | **Triangulate Faces** / **Poke Faces** (Face) | | Split faces into triangles along their outline / around a new centre vertex |
 | **Join Triangles** (Face) | | Join flat pairs of triangles into quads |
+| **Assign Texture** (Face, meshes) | | Paint the selected mesh faces with the texture last picked in the [Texture Browser](Texture-Browser). Clicking a texture while in Face select on a mesh does the same |
 
 **Interactive tools** (Extrude, Inset, Bevel): move the mouse to size, or type a number. A minus flips an extrude, `Shift` inverts grid snapping while extruding. Click or `Enter` confirms; `Escape` or right click cancels.
 

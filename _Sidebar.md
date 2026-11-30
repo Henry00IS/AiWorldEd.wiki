@@ -28,6 +28,8 @@
 - [Stairs Generator](Stairs-Generator)
 - [Arch Generator](Arch-Generator)
 - [Blast Hole](Blast-Hole)
+- [Solid Script](Solid-Script)
+- [Path](Path)
 - [CSG Operations](CSG-Operations)
 - [Primitives](Primitives)
 - [Terrain](Terrain)

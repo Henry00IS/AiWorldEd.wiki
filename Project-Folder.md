@@ -8,7 +8,7 @@ Pick one folder on disk as your project. The editor shows its files, reads textu
 
 1. Click **Open Project Folder…** and choose a folder.
 2. Allow **edit** access when the browser asks.
-3. **Double-click** a level or model (`.obj`, `.fbx`, `.glb`, `.vmf`) to open it. Drag a curve onto a curve field, such as a [Column](Column-Generator) **Profile**.
+3. **Double-click** a level or model (`.obj`, `.fbx`, `.glb`, `.vmf`) to open it. Drag a curve onto a curve field, such as a [Column](Column-Generator) **Profile**. Drag a script (`.aiscript`) onto a [Solid Script](Solid-Script)'s **Script** row or into its editor, and a path (`.aipath`) onto a [Path](Path) row.
 
 | Control | What it does |
 |---|---|

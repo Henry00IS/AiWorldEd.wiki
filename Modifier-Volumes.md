@@ -8,7 +8,7 @@ Boxes that change the brushes inside them: bevel, repeat, mirror, lean, smooth o
 
 1. Add a volume and place it over your brushes.
 2. Select the volume. Its **stack** shows in Properties.
-3. Click **Add Modifier** to stack more, e.g. Bevel, then Mirror. They run top to bottom. The menu lists **Duplicate** modifiers (Linear Array, Radial Array, Transform Array, Mirror) and **Finish** modifiers (Shear, Bevel, Smooth Shading, Physics Shatter).
+3. Click **Add Modifier** to stack more, e.g. Bevel, then Mirror. They run top to bottom. The menu lists **Duplicate** modifiers (Linear Array, Radial Array, Transform Array, Mirror) and **Finish** modifiers (Shear, Bevel, Smooth Shading, Physics Shatter), then **Solid Script** (runs a [Solid Script](Solid-Script) on the content).
 
 ![Bevel volume](images/bevel-volume.png)
 
@@ -46,9 +46,9 @@ No volume needed: select a single brush or CSG group and use **Add Modifier** in
 | Modifier | Key options |
 |---|---|
 | **Bevel** | **Distance** and **Width Mode** (how it is measured: **Offset**, **Width**, **Depth**, **Percent**, **Absolute**), **Segments** (more = rounder), **Profile** (0.25 = straight chamfer, 0.5 = round), **Limit Method** (**Angle**: only edges sharper than **Max Angle**), **Clamp Overlap** (stops bevels crossing), **Corner** (**Simple** or **Planar Patch**), **Strip Normals** (**Smooth** for soft shading), **Texture** layout |
-| **Array** | **Count** (includes the original), **Spacing** (**Fixed step**, **Relative to size**, **Fit distance**, **Size × plus step**), **Axes** (volume or world), **Start / End Cap**, **Randomize** (offset, rotation, scale from a **Seed**) |
-| **Radial Array** | **Distribution** (**Full ring**, **Arc**, **Angle step**), **Axis**, **Radius**, **Rise per Step** (helix), **Rotate Copies** |
+| **Array** | **Count** (includes the original), **Spacing** (**Fixed Step**, **Relative To Size**, **Fit Distance**, **Size × Plus Step**), **Axes** (**Volume** or **World**), **Start / End Cap**, **Randomize** (offset, rotation, scale from a **Seed**) |
+| **Radial Array** | **Distribution** (**Full Ring**, **Arc**, **Angle Step**), **Axis**, **Radius**, **Rise per Step** (helix), **Rotate Copies** |
 | **Transform Array** | **Move** and **Turn °** applied again per copy |
-| **Mirror** | **Axis**, **Plane** (centre or a side), **Bisect** (cut at the plane so halves meet), **Flip**, **Readable Text** |
+| **Mirror** | **Axis**, **Plane** (**Volume Center**, **Negative Side** or **Positive Side**), **Bisect** (cut at the plane so halves meet), **Flip**, **Readable Text** |
 | **Shear** | **Shear Axis**, **Along**, **Angle °** or **Factor**, **Pivot** |
 | **Smooth Shading** | **Max Angle**: faces meeting below it look smooth. 0 = flat |
