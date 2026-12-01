@@ -4,7 +4,7 @@ Round and angled shapes that fill a box: cylinder, cone, sphere, capsule, torus,
 
 ![Shape generators](images/shape-generators.png)
 
-**Where:** select the solid model (or a brush) → Properties → **Solid Model → Add Shape**.
+**Where:** select the solid model (or a brush) → Inspector → **Solid Model → Add Shape**.
 
 1. Click a shape icon. A volume with the shape appears.
 2. Resize the box with the [Bounds Tool](Bounds-Tool). The shape refits to it.

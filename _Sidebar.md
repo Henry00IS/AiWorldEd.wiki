@@ -5,7 +5,7 @@
 - [Navigation](Navigation)
 - [Viewport Layouts](Viewport-Layouts)
 - [Shading Modes](Shading-Modes)
-- [Hierarchy](Hierarchy)
+- [Outliner](Outliner)
 - [Keyboard Shortcuts](Keyboard-Shortcuts)
 
 **Select & Transform**

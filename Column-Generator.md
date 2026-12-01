@@ -4,7 +4,7 @@ Fills a box with a turned column, post or pillar.
 
 ![Adding a column](images/column-generator.gif)
 
-**Where:** select the solid model (or a brush) → Properties → **Solid Model → Add Shape → Column**.
+**Where:** select the solid model (or a brush) → Inspector → **Solid Model → Add Shape → Column**.
 
 1. Click **Column**. A column volume appears.
 2. Resize the box with the [Bounds Tool](Bounds-Tool). The column refits to it.

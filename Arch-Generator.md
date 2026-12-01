@@ -4,7 +4,7 @@ Fills a box with an arch, a wall with an arched opening, or a tunnel.
 
 ![Adding an arch](images/arch-generator.gif)
 
-**Where:** select the solid model (or a brush) → Properties → **Solid Model → Add Shape → Arch**.
+**Where:** select the solid model (or a brush) → Inspector → **Solid Model → Add Shape → Arch**.
 
 1. Click **Arch**. An arch volume appears.
 2. Resize the box with the [Bounds Tool](Bounds-Tool). The arch refits to it.

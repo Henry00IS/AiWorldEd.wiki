@@ -4,7 +4,7 @@ Fills a box with a straight flight of steps.
 
 ![Adding stairs](images/stairs-generator.gif)
 
-**Where:** select the solid model (or a brush) → Properties → **Solid Model → Add Shape → Stairs**.
+**Where:** select the solid model (or a brush) → Inspector → **Solid Model → Add Shape → Stairs**.
 
 1. Click **Stairs**. A stairs volume appears.
 2. Resize the box with the [Bounds Tool](Bounds-Tool). The steps refit to it.

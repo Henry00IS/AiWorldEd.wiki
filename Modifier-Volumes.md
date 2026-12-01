@@ -7,7 +7,7 @@ Boxes that change the brushes inside them: bevel, repeat, mirror, lean, smooth o
 ![Add Brushes menu](images/menu-add-brushes.png)
 
 1. Add a volume and place it over your brushes.
-2. Select the volume. Its **stack** shows in Properties.
+2. Select the volume. Its **stack** shows in the Inspector.
 3. Click **Add Modifier** to stack more, e.g. Bevel, then Mirror. They run top to bottom. The menu lists **Duplicate** modifiers (Linear Array, Radial Array, Transform Array, Mirror) and **Finish** modifiers (Shear, Bevel, Smooth Shading, Physics Shatter), then **Solid Script** (runs a [Solid Script](Solid-Script) on the content).
 
 ![Bevel volume](images/bevel-volume.png)

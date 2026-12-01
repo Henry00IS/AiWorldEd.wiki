@@ -4,7 +4,7 @@ Draw the outline of a turned shape. The [Column Generator](Column-Generator) spi
 
 ![Browsing presets](images/curve-editor-presets.gif)
 
-**Where:** select a column → Properties → **Column → Profile**. Click the preview strip (or focus it and press `Enter` / `Space`). The editor opens beside the inspector.
+**Where:** select a column → Inspector → **Column → Profile**. Click the preview strip (or focus it and press `Enter` / `Space`). The editor opens beside the Inspector.
 
 **How to read the graph:** left (`x0`) is the bottom of the column, right (`x1`) is the top. Height is the radius: `y1` is half the box width.
 

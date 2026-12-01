@@ -17,4 +17,4 @@ Turn objects around an axis.
 | Type a number | Turn exactly that many degrees |
 | `Enter` / `Escape` | Confirm / cancel |
 
-**Global / Local** (top toolbar) sets world or object axes. Type exact angles in **Properties → Rotation**.
+**Global / Local** (top toolbar) sets world or object axes. Type exact angles in **Inspector → Rotation**.

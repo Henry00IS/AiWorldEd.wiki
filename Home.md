@@ -7,7 +7,7 @@ Quick, visual guides for **AiWorldEd**, the 3D level editor that runs in your br
 ![AiWorldEd](images/csg-subtract.gif)
 
 ### Basics
-[Getting Started](Getting-Started) · [Navigation](Navigation) · [Viewport Layouts](Viewport-Layouts) · [Shading Modes](Shading-Modes) · [Hierarchy](Hierarchy) · [Keyboard Shortcuts](Keyboard-Shortcuts)
+[Getting Started](Getting-Started) · [Navigation](Navigation) · [Viewport Layouts](Viewport-Layouts) · [Shading Modes](Shading-Modes) · [Outliner](Outliner) · [Keyboard Shortcuts](Keyboard-Shortcuts)
 
 ### Select & Transform
 [Object Select](Object-Select) · [Bounds Tool](Bounds-Tool) · [Move Tool](Move-Tool) · [Rotate Tool](Rotate-Tool) · [Scale Tool](Scale-Tool) · [Duplicate](Duplicate) · [Snapping](Snapping) · [Align](Align) · [Object Menu](Object-Menu) · [Grid Tool](Grid-Tool)

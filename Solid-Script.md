@@ -1,19 +1,19 @@
 # Solid Script
 
-Build geometry from a list of command lines, no code typing needed. Every line turns into solids in the viewport, and the script's **Input** lines become sliders in Properties.
+Build geometry from a list of command lines, no code typing needed. Every line turns into solids in the viewport, and the script's **Input** lines become sliders in the Inspector.
 
 ![Open the Spiral Staircase example and change its inputs](images/solid-script.gif)
 
-**Where:** select the solid model (or a brush) → Properties → **Solid Model → Add Shape → Solid Script**.
+**Where:** select the solid model (or a brush) → Inspector → **Solid Model → Add Shape → Solid Script**.
 
 1. Click **Solid Script**. A box with a sample script (a cube with a sphere cut out) appears.
 2. Click **Edit Script** to open the script editor.
 3. **Double-click** a command in the palette (or drag it in) to add it below the current line. **Double-click** a line to change its values.
-4. Close the editor. Resize the box with the [Bounds Tool](Bounds-Tool) and tweak the script's inputs in Properties.
+4. Close the editor (`Escape` or its close button). Resize the box with the [Bounds Tool](Bounds-Tool) and tweak the script's inputs in the Inspector.
 
 > **Tip:** **Examples…** opens ready-made scripts such as **Spiral Staircase**. Undo brings your own script back.
 
-### Properties
+### Options
 
 | Option | What it does |
 |---|---|

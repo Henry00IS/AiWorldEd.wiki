@@ -9,8 +9,8 @@ AiWorldEd runs in your browser. **[Open the editor](https://Henry00IS.github.io/
 | **Top toolbar** | Menus, undo/redo, snapping, panels, **Documentation** (opens this wiki), [MCP](MCP-Server) |
 | **Viewports** | Top, Front, Side and Perspective views |
 | **Viewport tools** | Select, Face, Clip and Grid tools plus transform modes |
-| **Hierarchy** | Every object in the scene |
-| **Properties** | Position, rotation, scale and settings of the selection |
+| **Outliner** | Every object in the scene ([Outliner](Outliner)) |
+| **Inspector** | Position, rotation, scale and settings of the selection |
 
 ![Top toolbar](images/toolbar.png)
 

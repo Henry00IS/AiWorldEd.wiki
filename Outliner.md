@@ -1,10 +1,10 @@
-# Hierarchy
+# Outliner
 
-Lists every object in the scene. Click to select, hide, lock or reorganize.
+Lists every object in the scene. Click to select, hide, lock, rename or reorganize.
 
-![Selecting and hiding in the hierarchy](images/hierarchy.gif)
+![Selecting, hiding and renaming in the Outliner](images/outliner.gif)
 
-**Where:** right side of the editor, next to Properties.
+**Where:** the **OUTLINER** pane on the right, next to the **INSPECTOR**. Any view can become an Outliner through its name menu ([Viewport Layouts](Viewport-Layouts)).
 
 | Action | Input |
 |---|---|

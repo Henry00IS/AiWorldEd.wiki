@@ -12,7 +12,7 @@ Copy objects in place or while moving.
 | Group / Ungroup | `Shift+G` / `Shift+U` |
 | Delete | `Delete` |
 
-**Where:** also in the **Edit** menu and the [Hierarchy](Hierarchy) right-click menu.
+**Where:** also in the **Edit** menu and the [Outliner](Outliner) right-click menu.
 
 ![Edit menu](images/menu-edit.png)
 

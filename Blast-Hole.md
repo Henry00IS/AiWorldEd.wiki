@@ -4,7 +4,7 @@ Punches a ragged, broken hole through a wall. Change the **Seed** for a new shap
 
 ![Blast holes with different seeds, then Bricks](images/blast-hole.gif)
 
-**Where:** select the solid model (or a brush) → Properties → **Solid Model → Add Shape → Blast Hole**.
+**Where:** select the solid model (or a brush) → Inspector → **Solid Model → Add Shape → Blast Hole**.
 
 1. Click **Blast Hole** and place its box over a wall. The hole runs through the box's **Z** depth.
 2. Press `A` (or click **Subtractive**) to cut it into the wall.

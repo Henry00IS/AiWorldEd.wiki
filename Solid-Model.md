@@ -4,7 +4,7 @@ Build levels from brushes. **Additive** brushes add solid space; **Subtractive**
 
 ![Carving with a subtractive brush](images/solid-model-subtract.gif)
 
-**Where:** select a brush or the solid model, then use **Solid Model** in Properties.
+**Where:** select a brush or the solid model, then use **Solid Model** in the Inspector.
 
 ![Solid Model properties](images/solid-model-props.png)
 
@@ -33,7 +33,7 @@ Build levels from brushes. **Additive** brushes add solid space; **Subtractive**
 | **Solid Script** | A shape built by a [Solid Script](Solid-Script) |
 | **Path** | A [Path](Path) object that Solid Script shapes can follow |
 
-Generators stay editable: resize the box and the shape refits. **Convert to Brush** (in the generator's Properties) replaces it with the plain brushes it builds, so you can edit each by hand. Undo brings the generator back.
+Generators stay editable: resize the box and the shape refits. **Convert to Brush** (in the Inspector) replaces it with the plain brushes it builds, so you can edit each by hand. Undo brings the generator back.
 
 **Groups:** select brushes and press `Shift+G`. Select the group to set how it combines as a whole.
 

@@ -18,4 +18,4 @@ Move objects along an axis.
 | `Enter` / `Escape` | Confirm / cancel |
 | Hold `Alt` when you start | Move a copy ([Duplicate](Duplicate)) |
 
-**Global / Local** (top toolbar) sets the arrows to world or object axes. Moves follow [Snapping](Snapping). Type exact values in **Properties → Position**.
+**Global / Local** (top toolbar) sets the arrows to world or object axes. Moves follow [Snapping](Snapping). Type exact values in **Inspector → Position**.
