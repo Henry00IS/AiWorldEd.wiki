@@ -37,6 +37,8 @@ Generators stay editable: resize the box and the shape refits. **Convert to Brus
 
 **Groups:** select brushes and press `Shift+G`. Select the group to set how it combines as a whole.
 
+**Several models:** **Add → Brushes → Solid Model** adds another one. Brushes only combine with brushes of their own model; move them between models in the [Outliner](Outliner#move-to-model).
+
 The level updates live while you move brushes.
 
 > **Tip:** **Overlap** shading (`6`) shows every brush volume: cyan adds, orange subtracts, violet intersects.
