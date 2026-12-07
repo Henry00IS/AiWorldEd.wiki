@@ -14,8 +14,8 @@ Fills a box with a turned column, post or pillar.
 |---|---|
 | **Profile** | The outline from bottom (left) to top (right). Click it to open the [Curve Editor](Curve-Editor). **Base** / **Top** under it switch the fixed-height markers |
 | **Sides** | Number of sides on round sections (4 to 32) |
-| **Depth / width** | Squashes the column front to back. Round becomes oval |
-| **Fixed Base / Top Height** | Keeps the base or capital the same height when you resize |
+| **Depth / Width** | Squashes the column front to back. Round becomes oval |
+| **Fixed Base Height** / **Fixed Top Height** | Height in metres of the part below the **Base** marker / above the **Top** marker. It stays the same when you resize. Shown only when the profile has that marker |
 | **Wrap** | **Tile Per Metre** (whole repeats about once per metre, seam closes), **Stretch** once around, or **Tile** a set number of times |
 | **Repeat Around** | How often the texture repeats around |
 | **Along** | **Match texel density** (square tiles) or **Repeat count** |
