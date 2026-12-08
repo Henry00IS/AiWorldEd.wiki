@@ -8,12 +8,12 @@ Slice an object with a cutting plane.
 
 1. Pick **Clip Plane**.
 2. Click two points to draw the cut line. Add a third point to tilt the plane freely.
-3. Drag any point to adjust it. Snapping applies.
-4. Press **Clip** or **Split**.
+3. Drag any point to adjust it. Points snap to the grid; hold `Shift` for free placement.
+4. Press `Enter` to clip or `X` to split.
 
-| Button | Key | What it does |
-|---|---|---|
-| **Flip** | `F` | Swap which side is kept |
-| **Clip** | `Enter` | Keep one side, delete the other |
-| **Split** | `X` | Cut into two pieces, keep both |
-| Cancel | `Escape` | Leave without cutting |
+| Key | What it does |
+|---|---|
+| `F` | **Flip**: swap which side is kept |
+| `Enter` | **Clip**: keep one side, delete the other |
+| `X` | **Split**: cut into two pieces, keep both |
+| `Escape` | Leave without cutting |

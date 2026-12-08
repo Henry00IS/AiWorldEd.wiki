@@ -34,4 +34,4 @@ You can also drop an `.aiworld` level file onto the editor to open it.
 
 ### Level History
 
-Your level is saved as you work. **Autosaves** protect you from a crash; snapshots are kept for 14 days. Click **Restore** (or double-click a save) to go back; leave a [room](Collaborate) first. **Star** a save to keep it forever.
+Needs an open [Project Folder](Project-Folder) (or a [room](Collaborate)). Your level is saved as you work. **Autosaves** protect you from a crash; snapshots are kept for 14 days. Click **Restore** (or double-click a save) to go back; leave a [room](Collaborate) first. **Star** a save to keep it forever.

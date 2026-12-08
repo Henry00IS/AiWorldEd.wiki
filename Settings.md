@@ -4,11 +4,11 @@ Change the look, controls and keyboard shortcuts.
 
 ![Settings](images/settings-panel.png)
 
-**Where:** top toolbar, gear icon. **Reset…** restores all defaults.
+**Where:** top toolbar, gear icon. **Reset…** (after a confirm) restores every setting, workspace and viewport layout to its default and reloads the editor. Unsaved changes are lost.
 
 | Tab | Options |
 |---|---|
-| **View** | **Theme** (System, Light, Dark), **Expanded Toolbar Button Labels**, **Texture Filtering** (**Smooth (Trilinear)**, **Bilinear**, **Point (Nearest)** for crisp pixels), **Anisotropic Filtering** (sharper floors at an angle), texture **Icon Size**, **Renderer Font Size** |
+| **View** | **Theme** (System, Light, Dark), **Expanded Toolbar Button Labels**, **Texture Filtering** (**Smooth (Trilinear)**, **Bilinear**, **Point (Nearest)** for crisp pixels), **Anisotropic Filtering** (sharper floors at an angle; Smooth or Bilinear only), texture **Icon Size**, **Renderer Font Size** |
 | **Mouse** | See below |
 | **Keyboard** | Click any shortcut and press a new key. The list at the bottom shows fixed keys for reference |
 | **Update** | Desktop app: check for and install a new version |

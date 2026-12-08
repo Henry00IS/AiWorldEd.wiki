@@ -1,6 +1,6 @@
 # Keyboard Shortcuts
 
-All defaults. Change them in [Settings](Settings) → **Keyboard**.
+All defaults. Change most of them in [Settings](Settings) → **Keyboard**.
 
 | Tools | |
 |---|---|

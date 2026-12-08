@@ -15,7 +15,7 @@ Change how a viewport draws your level.
 | **Clay** | `5` | Judge shapes: plain grey, lit, with brush wires |
 | **Overlap** | `6` | See brush volumes: cyan adds, orange subtracts, violet intersects. Overlaps glow brighter |
 
-The three toggles on the left of the header add overlays:
+The three toggles left of the shading buttons add overlays:
 
 | Toggle | Shows |
 |---|---|
