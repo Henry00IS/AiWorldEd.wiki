@@ -19,6 +19,7 @@ Walk through your level as a player to test it.
 | Pick a toy | `1` empty hands · `2` tennis ball · `3` soccer ball · `4` paper plane · `5` keyboard · `6` grapple beam. In first person also the mouse wheel |
 | Throw | Hold **left mouse** to wind up, release to throw (longer = harder) |
 | Zoom (third person) | Mouse wheel |
+| Next gear | `Q` (the key left of `W` on your layout). See [Gear](#gear) |
 
 | Toy | What it does |
 |---|---|
@@ -43,7 +44,7 @@ Press `5`, then **left click** to put the keyboard down in front of you. You sta
 | Instrument | `←` / `→`: Sine, Square, Triangle, Organ, Piano, Choir, Strings, Strings + Piano. Your pick is remembered |
 | Octave | `↑` / `↓` |
 
-The status bar shows the instrument and octave. While the keyboard is out, the number keys play notes, so put it away (click) before pressing `1`–`6`.
+The status bar shows the instrument and octave. While the keyboard is out, the number keys play notes, so put it away (click) before pressing `1`–`6`. Stand upright (not on a wall) to put it down.
 
 ### Grapple beam
 
@@ -58,3 +59,17 @@ Press `6`. The crosshair lights up blue when what you aim at is in reach.
 | Climb | Hold `Space` while hooked on a wall to climb up and over its top |
 
 In third person the camera moves over your right shoulder while the grapple is picked.
+
+### Gear
+
+![Walking up a wall and over it with the gravity boots](images/play-gravity-boots.gif)
+
+Press `Q` to put on the next gear: **Gravity Boots**, then **Wall Climbing Kit**, then **No Gear**. The slot right of the toys shows what you wear. You start with no gear. Change the key in [Settings](Settings) → **Keyboard** → **Play Mode**.
+
+| Gear | What it does |
+|---|---|
+| **Gravity Boots** | Walk onto walls and ceilings: walk into a surface to step onto it, or walk over an edge to wrap around it. Close surfaces pull you, so you can walk all around a box |
+| **Wall Climbing Kit** | Walk into a steep wall to cling to it. `W` / `S` climb up and down, `A` / `D` sideways, `Space` jumps off. At the top you pull yourself up |
+| **No Gear** | Normal walking |
+
+With or without gear, you grab a ledge when you fall onto it while moving into its wall (for example at the end of a jump). While hanging, `A` / `D` move along the edge, move toward the wall or press `Space` to pull up, move away to let go.

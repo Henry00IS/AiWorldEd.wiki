@@ -13,7 +13,7 @@ All defaults. Change most of them in [Settings](Settings) → **Keyboard**.
 | `Shift+E` | Extrude faces |
 | `A` | Toggle brush Additive / Subtractive |
 | `Escape` | Cancel / deselect |
-| `Space` | [Play Mode](Play-Mode) (inside: `1`–`6` picks a toy, `5` is the keyboard, `6` the grapple beam) |
+| `Space` | [Play Mode](Play-Mode) (inside: `1`–`6` picks a toy, `5` is the keyboard, `6` the grapple beam, `Q` next gear) |
 
 | Edit Mode | |
 |---|---|
@@ -58,11 +58,15 @@ All defaults. Change most of them in [Settings](Settings) → **Keyboard**.
 | `G` / `R` / `S` | Move / rotate / scale the texture |
 | Hold `M` | Smear the texture while dragging |
 
-| Edit handles (after **Edit**, see [Path](Path)) | |
+| Path editing (after **Edit**, see [Path](Path)) | |
 |---|---|
-| `Ctrl+Click` | Add a path point |
-| `Delete` | Remove the selected path points |
-| `X` `Y` `Z` | Lock a path drag to one axis |
+| `Ctrl+Click` / double-click a line | Add a point / insert one on a stretch |
+| `E` / `K` / `Delete` | Add point / subdivide / delete points |
+| `Shift+1` … `Shift+5` | Straight, Smooth, Bezier, Arc, Quadratic |
+| `C` / `Shift+R` | Close or open / reverse the path |
+| `[` / `]` (`Shift` = 15°) / `Alt+T` | Twist −45° / +45° / remove twist |
+| `Ctrl+A` / `Alt+A` | Select all / no points |
+| `X` `Y` `Z` | Lock a drag to one axis |
 | Hold `Shift` while dragging | Flip grid snapping |
 | `Escape` | Back to Bounds |
 
