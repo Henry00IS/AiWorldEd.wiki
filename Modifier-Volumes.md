@@ -8,7 +8,7 @@ Boxes that change the brushes inside them: bevel, repeat, mirror, lean, smooth o
 
 1. Add a volume and place it over your brushes.
 2. Select the volume. Its **stack** shows in the Inspector.
-3. Click **Add Modifier** to stack more, e.g. Bevel, then Mirror. They run top to bottom. The menu lists **Duplicate** modifiers (Linear Array, Radial Array, Transform Array, Mirror) and **Finish** modifiers (Shear, Bevel, Smooth Shading, Physics Shatter), then **Solid Script** (runs a [Solid Script](Solid-Script) on the content).
+3. Click **Add Modifier** to stack more, e.g. Bevel, then Mirror. They run top to bottom. The menu lists **Duplicate** modifiers (Linear Array, Radial Array, Transform Array, Path Array, Mirror) and **Finish** modifiers (Shear, Bevel, Smooth Shading, Physics Shatter), then **Solid Script** (runs a [Solid Script](Solid-Script) on the content).
 
 ![Bevel volume](images/bevel-volume.png)
 
@@ -49,6 +49,7 @@ No volume needed: select a single brush or CSG group and use **Add Modifier** in
 | **Array** | **Count** (includes the original), **Spacing** (**Fixed Step**, **Relative To Size**, **Fit Distance**, **Size × Plus Step**), **Axes** (**Volume** or **World**), **Start / End Cap**, **Randomize** (offset, rotation, scale from a **Seed**) |
 | **Radial Array** | **Distribution** (**Full Ring**, **Arc**, **Angle Step**), **Axis**, **Radius**, **Rise per Step** (helix), **Rotate Copies** |
 | **Transform Array** | **Move** and **Turn °** applied again per copy |
+| **Path Array** | Spreads copies evenly along a path: **Count** (includes the original), **Path** (**Own Path**, drawn with **Edit**, or a Path object picked by name), **Align** (copies turn and roll with the path). See [Path](Path#repeat-an-object-along-a-path) |
 | **Mirror** | **Axis**, **Plane** (**Volume Center**, **Negative Side** or **Positive Side**), **Bisect** (cut at the plane so halves meet), **Flip**, **Readable Text** |
 | **Shear** | **Shear Axis**, **Along**, **Angle °** or **Factor**, **Pivot** |
 | **Smooth Shading** | **Max Angle**: faces meeting below it look smooth. 0 = flat |

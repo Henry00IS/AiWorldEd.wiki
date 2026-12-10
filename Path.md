@@ -4,14 +4,15 @@ A line of points you draw in the scene, such as the bottom corners of a room or 
 
 ![Drag a corner of a baseboard path, then close the loop](images/path-edit.gif)
 
-**Two kinds:**
+**Three ways to use one:**
 
 - **Path input:** a script with an `Input` line of **Type** `Path` keeps its own path. Try the **Baseboard** example (**Examples… → Basics**).
 - **Path object:** **Solid Model → Add Shape → Path** adds a path that stands on its own. Name it in the [Outliner](Outliner); any script's Path input can follow it.
+- **Path Array:** a modifier that repeats an object along a path (see below).
 
 ### Draw and edit
 
-Select the object and click **Edit** at its center (Bounds tool). The status bar shows **Path** (or **Generator** for a script) and the path tools appear.
+Select the object and click **Edit** at its center (Bounds tool). The status bar shows **Path** (or **Generator** for a script or Path Array) and the path tools appear.
 
 | Action | Input |
 |---|---|
@@ -48,6 +49,18 @@ A bar at the bottom of the view while you edit a path. Tools act on the selected
 | Select all / none | `Ctrl+A` / `Alt+A` | Selects every point of the path, or none |
 
 A twisted path shows violet lines and coils. Drag the diamond on a selected point's line to twist it by hand (snaps while grid snapping is on, `Shift` flips it, `Escape` takes it back).
+
+### Repeat an object along a path
+
+![Add a Path Array to the cube, set Count, then drag and add path points](images/path-array.gif)
+
+Select the object, click **Add Modifier → Path Array**, then **Edit** to shape its path. Copies spread evenly from the path's start to its end, the original at the start.
+
+| Option | What it does |
+|---|---|
+| **Count** | Number of copies, including the original |
+| **Path** | **Own Path** (draw it with **Edit**) or a Path object picked by name to follow |
+| **Align** | On: each copy turns as the path turns and rolls with its twist. Off: copies keep the object's facing |
 
 ### Options
 

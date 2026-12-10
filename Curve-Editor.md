@@ -103,21 +103,13 @@ Set **Side** to **Custom** and a second line appears for the −X side. Switch l
 
 Pick these presets to see what the editor can do.
 
-**Syringe** (set the box to about 0.03 × 0.14 m)
+**Syringe** (box about 0.03 × 0.14 m): **Linear** steps for barrel and plunger, a thin **Stadium** finger grip, a **Cross** plunger rod.
 
 ![Syringe preset](images/curve-syringe.png)
 
-- Straight **Linear** segments with vertical steps make the barrel, flange and plunger.
-- A thin **Stadium** segment makes the oval finger grip.
-- A **Cross** segment (**Arm Width** 0.16) makes the plunger rod.
-
-**Phillips Screwdriver** (about 0.032 × 0.25 m)
+**Phillips Screwdriver** (about 0.032 × 0.25 m): an 8-sided **Polygon** handle, a **Round** shaft, and **Cross** segments with **Blend** for the tip.
 
 ![Phillips Screwdriver preset](images/curve-phillips-screwdriver.png)
-
-- A **Polygon** with 8 **Sides** makes the octagonal handle; **Quadratic** segments round its ends.
-- The shaft stays **Round**.
-- Two short **Cross** segments with **Blend** on morph the round shaft into the cross tip, which tapers to a point.
 
 **More to try:** **Flathead Screwdriver** (a **Bar** whose **End** is thinner than its **Thickness**), **Chef's Knife** (**Custom** side), **Twisted Octagonal Column** and **Solomonic Column** (**Twist**), **Block Stack** (**Rotation**).
 
